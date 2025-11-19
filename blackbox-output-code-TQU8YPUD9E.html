@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - NavaLedge</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>NavaLedge</h1>
+        <div class="profile-icon" onclick="window.location.href='profile.html'">
+            <img src="profile-placeholder.png" alt="Profile" id="profile-pic">
+        </div>
+    </header>
+    <main>
+        <div class="search-hero">
+            <h2>Search for Books and Study Materials</h2>
+            <div class="search-bar">
+                <input type="text" id="search-input" placeholder="Enter keywords (e.g., 'physics textbooks')...">
+                <button onclick="performSearch()">Search</button>
+            </div>
+            <div id="search-results"></div>
+        </div>
+        <div class="dashboard">
+            <div class="year-section" onclick="openYear(1)">1st Year</div>
+            <div class="year-section" onclick="openYear(2)">2nd Year</div>
+            <div class="year-section" onclick="openYear(3)">3rd Year</div>
+            <div class="year-section" onclick="openYear(4)">4th Year</div>
+        </div>
+        <div id="year-content" style="display:none;">
+            <h2 id="year-title"></h2>
+            <div id="file-list"></div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile - NavaLedge</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>NavaLedge</h1>
+        <button onclick="window.location.href='dashboard.html'">Back to Dashboard</button>
+    </header>
+    <main>
+        <div class="profile">
+            <img src="profile-placeholder.png" alt="Profile" id="profile-pic">
+            <form id="profile-form">
+                <label>Name: <input type="text" id="name"></label>
+                <label>Photo: <input type="file" id="photo"></label>
+                <label>Preferences:</label>
+                <label><input type="checkbox" id="dark-mode"> Dark Mode</label>
+                <label><input type="checkbox" id="notifications"> Notifications</label>
+                <button type="button" onclick="changePassword()">Change Password</button>
+                <button type="submit">Save Changes</button>
+            </form>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
